@@ -1,0 +1,32 @@
+<section class="hero glass" id="hero" aria-labelledby="home-heading">
+  <div class="hero-tilt">
+    <div class="liquid-strip"></div>
+    <div class="hero-content">
+      <a href="https://docs.layer5.io/kanvas/guides/snapshots/kanvas-snapshot/" target="_blank" rel="noreferrer" class="pill">
+        Kanvas Snapshots
+      </a>
+      <h1 id="home-heading">Infrastructure as Design</h1>
+      <p>
+        Kanvas is a collaborative cloud infrastructure diagramming tool for engineering teams. Collaborate in real time on architecture maps, Kubernetes cloud patterns, and topologies while Kanvas auto-documents every intent.
+      </p>
+      <div class="cta hero-example-actions">
+        <a class="button primary" href="#example"><span>Explore an example</span></a>
+        <a class="button ghost" href="https://kanvas.new" target="_blank" rel="noreferrer"><span>Launch Kanvas</span></a>
+      </div>
+    </div>
+    <a class="hero-visual hero-example glass--dark" href="#example" aria-label="Explore the Kubernetes frontend example">
+      <div class="hero-example-header">
+        <span>Frontend topology</span>
+        <span class="example-badge">Example workspace</span>
+      </div>
+      <div class="example-surface">
+        {{ partial "section/example-topology.html" (dict "after" true) }}
+      </div>
+      <div class="hero-example-footer">
+        <span>Demo activity · Snapshot updated</span>
+        <span aria-hidden="true">↘</span>
+      </div>
+    </a>
+  </div>
+</section>
+<a id="button-scroll-to-up"></a>

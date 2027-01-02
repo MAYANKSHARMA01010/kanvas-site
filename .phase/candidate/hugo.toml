@@ -1,0 +1,62 @@
+baseURL = "https://www.kanvas.new"
+title = "Kanvas"
+# Keep the configured base path when the 404 page is served at a missing URL.
+relativeURLs = false
+canonifyurls = false
+
+# Language settings
+contentDir = "content/en"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+# Useful when translating.
+enableMissingTranslationPlaceholders = true
+
+[menu]
+
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 10
+
+  [[menu.main]]
+    name = "Getting Started"
+    url = "/getting-started/"
+    weight = 20
+
+  [[menu.main]]
+    name = "Community"
+    url = "/community/"
+    weight = 30
+
+[params]
+  dark-mode = true
+  logo_light = "images/kanvas-logo-light.svg"
+  logo_dark = "images/kanvas-logo-dark.svg"
+  description = "Kanvas is a collaborative cloud infrastructure diagramming tool for engineering teams. Design, review, and deploy Kubernetes and multi-cloud infrastructure visually, in real time."
+
+  canonicalBaseURL = "https://www.kanvas.new"
+
+# Expose content and static images under assets so the Markdown image render hook can encode them to WebP.
+# Keep all standard mounts explicit because any [[module.mounts]] overrides Hugo defaults.
+[module]
+  [[module.mounts]]
+    source = "content/en"
+    target = "content"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "content/en"
+    target = "assets/contentimg"
+  [[module.mounts]]
+    source = "static"
+    target = "assets/staticimg"

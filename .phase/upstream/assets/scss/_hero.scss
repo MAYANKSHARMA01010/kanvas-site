@@ -1,0 +1,220 @@
+.hero-section {
+  padding: $spacer * 2 $spacer * 1.5;
+  text-align: center;
+  margin-top: 4vh;
+  margin-bottom: 4vh;
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacer * 0.75;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(#00b399, 0.3);
+    padding: $spacer * .5 $spacer;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: #00b399;
+    text-transform: uppercase;
+  }
+
+  .hero-title {
+    margin-top: $spacer;
+    font-size: 5rem;
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: $spacer;
+
+    // keep stroke, but use variable bg color
+    -webkit-text-stroke: 2px #050505;
+
+    .text-gradient {
+      background: linear-gradient(
+        90deg,
+        #00b399,
+        lighten(#00b399, 10%)
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+    color: $white;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+
+    strong {
+      color: #00b399;
+    }
+  }
+
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    padding-top: 3rem;
+
+    .stat-item {
+      display: flex;
+      gap: $spacer * .5;
+
+      i {
+        color: #00b399;
+        padding-top: 0.5rem;
+      }
+
+      strong {
+        display: block;
+        font-size: 1.5rem;
+        color: $white;
+      }
+
+      span {
+        color: $white;
+        font-size: 0.7rem;
+      }
+    }
+  }
+
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+
+    .btn-start {
+      background-color: #00b399;
+      color: #050505;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: $spacer * .5;
+      border: 0px solid #00b399;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.3s ease,
+                  border-color 0.3s ease;
+
+      i {
+        font-size: 0.9rem;
+      }
+
+      &:hover {
+        background-color: lighten(#00b399, 10%);
+        border-color: lighten(#00b399, 10%);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(#00b399, 0.3),
+                    0 0 16px rgba(#00b399, 0.15);
+      }
+
+      &:active {
+        transform: translateY(-1px);
+        transition-duration: 0.1s;
+      }
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: $white;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 1px solid rgba($white, 0.15);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.3s ease,
+                  border-color 0.3s ease,
+                  color 0.3s ease;
+
+      &:hover {
+        background-color: rgba($white, 0.06);
+        border-color: rgba($primary, 0.3);
+        color: #00b399;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      &:active {
+        transform: translateY(0);
+        transition-duration: 0.1s;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: $spacer * 2 $spacer * 1.5;
+
+    .hero-stats {
+      gap: 2rem;
+      padding-top: 2rem;
+
+      .stat-item {
+        strong {
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: $spacer * 1.5 $spacer;
+
+    .hero-stats {
+      gap: 1.5rem;
+      padding-top: 1.5rem;
+
+      .stat-item {
+        strong {
+          font-size: 1.1rem;
+        }
+      }
+    }
+  }
+}
+
+// scoll-up button 
+#button-scroll-to-up {
+  display: inline-block;
+  background-color: $primary;
+  width: 55.5px;
+  height: 55.5px;
+  text-align: center;
+  border-radius: 50%;
+  position: fixed;
+  bottom:-60px;
+  right: 30px;
+  z-index: 99999;
+  cursor: pointer;
+  transition: bottom 0.2s;
+}
+#button-scroll-to-up::after {
+  border-style: solid;
+	border-width: 0.25em 0.25em 0 0;
+	content: '';
+	display: inline-block;
+	height: 0.7em;
+	position: relative;
+  top: 1.4em;
+	transform: rotate(-45deg);
+	vertical-align: center;
+	width: 0.7em;
+  color: #fff;
+}
+#button-scroll-to-up.show {
+  bottom: 20px;
+}

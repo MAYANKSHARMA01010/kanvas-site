@@ -1,0 +1,2 @@
+Chrome/159.0.8154.113
+upstream lighthouse {"version":"13.9.1","performance":0.76,"forced":{"score":1,"details":{"type":"list","items":[{"type":"table","headings":[{"key":"source","valueType":"source-location","label":"Source"},{"key":"reflowTime","valueType":"ms","granularity":1,"label":"Total reflow time"}],"items":[]}]}},"warnings":[]}

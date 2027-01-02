@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "chrome-devtools-axi": "^0.1.46",
+    "chrome-devtools-mcp": "^1.17.0",
+    "lighthouse": "^13.9.1",
+    "node": "^22.24.0",
+    "puppeteer-core": "^26.3.0"
+  }
+}

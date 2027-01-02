@@ -1,0 +1,18 @@
+0 verbose cli /Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.phase/tools/node_modules/node/bin/node /Users/mayanksharma/.local/state/fnm_multishells/94587_1798827468817/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.24.0
+3 silly config load:file:/Users/mayanksharma/.local/share/fnm/node-versions/v22.13.0/installation/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.npmrc
+5 silly config load:file:/Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.phase/profile-home/.npmrc
+6 silly config load:file:/Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.phase/tools/node_modules/node/etc/npmrc
+7 verbose title npm config get registry
+8 verbose argv "config" "get" "registry"
+9 verbose logfile logs-max:10 dir:/Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.phase/profile-home/.npm/_logs/2027-01-01T18_20_11_551Z-
+10 verbose logfile /Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6/.phase/profile-home/.npm/_logs/2027-01-01T18_20_11_551Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/mayanksharma/.no-mistakes/worktrees/aa19a3d022cd/01MB97FHKS92ZE3390HEPSAYR6
+13 verbose os Darwin 27.2.0
+14 verbose node v22.24.0
+15 verbose npm  v10.9.2
+16 verbose exit 0
+17 info ok
